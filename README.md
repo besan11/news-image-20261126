@@ -1,12 +1,12 @@
 # news-image-20261126
 
-[![make.fun · news-image-20261126](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
+[![make.fun · news-image-20261126 — 26 November 2026 front page](https://make.fun/badge/news-image-20261126.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 [![rank](https://make.fun/badge/news-image-20261126/besan11/news-image-20261126/rank.svg)](https://make.fun/bounty/news-image-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 [![reward](https://make.fun/badge/news-image-20261126/besan11/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 Thursday 26 November 2026: 35 stories, 6 regions — Ukraine hits Savasleyka airbase, EU deadlocked over a €45bn loan, Kim orders wider nuclear deployment
 
-## Run it
+## Run it locally
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
